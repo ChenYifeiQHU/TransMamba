@@ -11,6 +11,7 @@ The summary includes:
 - Recall
 - F1-score
 - MCC
+- ROC-AUC
 - Average Precision (AP)
 
 The final results are provided in CSV format.
