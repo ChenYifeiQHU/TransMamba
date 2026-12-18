@@ -1,4 +1,3 @@
-
 # TransMamba: Astronomical Transient Classification
 
 This repository contains selected materials associated with our study on astronomical transient classification using a Mamba-based model.
@@ -38,7 +37,14 @@ Astronomical-Transient-Classification/
 
 ### ZTF Dataset
 
-The ZTF dataset used in this study is not included in this repository. Information about its source and availability is provided through the relevant publications and original data resources.
+The ZTF datasets used in this study are derived from the dataset described in the following publication:
+
+Liu, Y., Fan, L., et al. (2024). *Classification of real and bogus transients using active learning and semi-supervised learning.*
+
+- Paper: https://arxiv.org/abs/2412.02409
+- Original dataset repository: https://github.com/cherry0116/RB-C1000
+
+The original ZTF datasets are not included in this repository. Researchers interested in obtaining the datasets should refer to the original repository or contact the authors of the above publication.
 
 ### LSST Dataset
 
