@@ -1,12 +1,13 @@
+
 # TransMamba: Astronomical Transient Classification
 
 This repository contains selected materials associated with our study on astronomical transient classification using a Mamba-based model.
 
 ## 1. Overview
 
-TransMamba is designed to distinguish real astronomical transient sources from bogus detections. The study investigates the application of Mamba-based sequence modeling to astronomical image classification.
+TransMamba is designed to distinguish real astronomical transient sources from bogus detections. This study investigates the application of Mamba-based sequence modeling to astronomical image classification.
 
-The model combines image feature extraction and Mamba-based feature modeling for binary real-bogus classification.
+The proposed framework integrates convolutional feature extraction with bidirectional selective state-space modeling for binary real-bogus classification.
 
 ## 2. Repository Structure
 
@@ -25,6 +26,11 @@ Astronomical-Transient-Classification/
 ├── results/
 │   └── README.md
 │
+├── public_code/
+│   ├── README.md
+│   └── TransMamba_Public_Code.zip
+│
+├── .gitignore
 └── README.md
 ```
 
@@ -42,7 +48,7 @@ Researchers interested in obtaining the complete LSST dataset may contact the fi
 
 ## 4. Model Architecture
 
-The proposed model adopts a Vision Mamba-based architecture for astronomical transient classification. It combines convolutional image feature extraction with Mamba-based sequence modeling.
+The proposed TransMamba adopts a Vision Mamba-based architecture for astronomical transient classification. It integrates convolutional image feature extraction with bidirectional Mamba-based sequence modeling.
 
 Further information about the model architecture is provided in the [model](model/) directory.
 
@@ -74,11 +80,13 @@ The experimental results and statistical summaries are provided in the [results]
 
 ## 8. Code Availability
 
-This repository provides selected materials describing the proposed method, data processing procedures, and evaluation methodology.
+Selected Python modules and utilities are provided in the [public_code](public_code/) directory.
 
-The complete training implementation, trained model weights, and selected experimental configurations are not included in this release.
+The [public code package](public_code/TransMamba_Public_Code.zip) includes selected data preprocessing, model inference, and evaluation utilities.
 
-The repository is intended to document the research methodology and provide access to the materials selected for public release.
+The complete TransMamba model implementation, internal training procedures, trained model weights, and detailed training configurations are not included in this public release.
+
+This repository is intended to document the research methodology and provide selected materials for research reference.
 
 ## 9. Citation
 
