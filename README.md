@@ -57,11 +57,14 @@ The original ZTF datasets are not included in this repository. Researchers inter
 
 This study uses LSST data obtained through the ALeRCE broker.
 
-A selected subset of the LSST dataset will be publicly released through Zenodo, covering all six photometric passbands (u, g, r, i, z, and y). The released data will include only a portion of the available samples in each passband and do not represent the complete LSST dataset.
+Selected visualization examples of LSST astronomical transient observations are provided through Zenodo. These images are intended for illustrative and research reference purposes. The original FITS files and the complete LSST dataset are not included in this release.
 
-The complete LSST dataset is not included in this repository. Researchers interested in obtaining additional data or information may contact the first author.
+The complete LSST dataset is not publicly available. Researchers interested in obtaining the complete dataset may contact the first author to submit a data access request, subject to applicable data usage conditions.
 
 A Python script for downloading LSST data from the ALeRCE broker is provided in the [preprocessing](preprocessing/) directory (`Download_dataset.py`). The script supports downloading one selected passband at a time.
+
+The visualization examples are available at [Zenodo](https://doi.org/10.5281/zenodo.25376109).
+
 
 
 ## 4. Model Architecture
