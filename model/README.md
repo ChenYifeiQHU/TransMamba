@@ -1,12 +1,18 @@
 # Model Architecture
 
-The model adopts a Vision Mamba-based architecture for astronomical transient classification, aiming to distinguish real sources from bogus detections in ZTF observations.
+TransMamba is a Mamba-based architecture designed for astronomical transient real-bogus classification.
 
-The network consists of three main components:
-**Image Embedding:** Extracts image features and converts them into tokens.
-**Mamba Encoder:** Captures spatial feature relationships through bidirectional Mamba blocks.
-**Classification Head:** Produces the final real-bogus classification.
+The model combines convolutional feature extraction, tokenization, and bidirectional selective state-space modeling to capture local image features and global spatial context.
 
-The architecture combines convolutional feature extraction with Mamba-based sequence modeling.
+## Pre-trained Models
 
-Detailed training code, model weights, and hyperparameter settings are not included in this repository.
+Two pre-trained model checkpoints obtained from training on the ZTF dataset are provided in this directory:
+
+- `best_model1.pth`
+- `best_model2.pth`
+
+These checkpoints are provided for research reference and model evaluation.
+
+## Notes
+
+The complete model implementation and training code are not included in this repository.
