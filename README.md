@@ -11,13 +11,17 @@ The proposed framework integrates convolutional feature extraction with bidirect
 ## 2. Repository Structure
 
 ```text
+
 Astronomical-Transient-Classification/
 │
 ├── model/
-│   └── README.md
+│   ├── README.md
+│   ├── best_model1.pth
+│   └── best_model2.pth
 │
 ├── preprocessing/
-│   └── README.md
+│   ├── README.md
+│   └── Download_dataset.py
 │
 ├── evaluation/
 │   └── README.md
@@ -30,7 +34,9 @@ Astronomical-Transient-Classification/
 │   └── TransMamba_Public_Code.zip
 │
 ├── .gitignore
+│
 └── README.md
+
 ```
 
 ## 3. Dataset
