@@ -1,14 +1,16 @@
 # Data Preprocessing
 
-This directory describes the preprocessing procedures used for the ZTF astronomical transient dataset.
+This directory describes the data preprocessing procedures used in the TransMamba framework for astronomical transient classification.
 
-The preprocessing pipeline includes:
+The preprocessing pipeline mainly includes:
 
 - FITS image loading and data extraction.
-- Image size adjustment and normalization.
-- Dataset organization for real and bogus samples.
-- Preparation of training, validation, and test sets.
+- Image preprocessing and normalization.
+- Organization of real and bogus transient samples.
+- Dataset preparation and partitioning.
 
-The same preprocessing framework is used for both ZTF-g and ZTF-r data.
+The framework is applied to both ZTF and LSST datasets.
 
-The original ZTF datasets are not included in this repository. Dataset access information is provided in the project documentation.
+The preprocessing procedures are designed to provide consistent input data for subsequent model training and evaluation.
+
+Original astronomical datasets are not included in this repository. Please refer to the relevant data resources and publications for dataset access information.
