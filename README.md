@@ -46,11 +46,17 @@ Liu, Y., Fan, L., et al. (2024). *Classification of real and bogus transients us
 
 The original ZTF datasets are not included in this repository. Researchers interested in obtaining the datasets should refer to the original repository or contact the authors of the above publication.
 
+
 ### LSST Dataset
 
-A randomly selected subset of the LSST dataset will be released through Zenodo. The released data represent only a portion of the complete dataset.
+This study uses LSST data obtained through the ALeRCE broker.
 
-Researchers interested in obtaining the complete LSST dataset may contact the first author.
+A selected subset of the LSST dataset will be publicly released through Zenodo, covering all six photometric passbands (u, g, r, i, z, and y). The released data will include only a portion of the available samples in each passband and do not represent the complete LSST dataset.
+
+The complete LSST dataset is not included in this repository. Researchers interested in obtaining additional data or information may contact the first author.
+
+A Python script for downloading LSST data from the ALeRCE broker is provided in the [preprocessing](preprocessing/) directory (`Download_dataset.py`). The script supports downloading one selected passband at a time.
+
 
 ## 4. Model Architecture
 
