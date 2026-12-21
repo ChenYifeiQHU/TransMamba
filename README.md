@@ -84,14 +84,12 @@ The original ZTF datasets are not included in this repository. Researchers inter
 
 This study uses LSST data obtained through the ALeRCE broker.
 
-The LSST dataset used in this study is provided in FITS format through Google Drive. The dataset consists of two files:
+The LSST dataset used in this study is publicly available in FITS format through Google Drive. The dataset consists of two files:
 
 - `LSST_real_Dataset.fits`: Real astronomical transients.
 - `LSST_bogus_Dataset.fits`: Bogus detections.
 
-The FITS dataset is available at [Google Drive](https://drive.google.com/drive/folders/10qE5iCo-WireqJZDv26cAGkhKDhylrxa).
-
-Selected visualization examples of LSST astronomical transient observations are also provided through [Zenodo](https://doi.org/10.5281/zenodo.25376109) for illustrative and research reference purposes.
+The dataset can be downloaded from [Google Drive](https://drive.google.com/drive/folders/10qE5iCo-WireqJZDv26cAGkhKDhylrxa?usp=sharing).
 
 A Python script for downloading LSST data from the ALeRCE broker is provided in the [preprocessing](preprocessing/) directory (`Download_dataset.py`). The script supports downloading one selected passband at a time.
 
