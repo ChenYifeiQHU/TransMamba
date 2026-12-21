@@ -8,8 +8,8 @@ The model combines convolutional feature extraction, tokenization, and bidirecti
 
 Two pre-trained model checkpoints obtained from training on the ZTF dataset are provided in this directory:
 
-- `best_model1.pth`
-- `best_model2.pth`
+- `ZTF-pretain-model.pth`
+- `LSST-fine-tune-model.pth`
 
 These checkpoints are provided for research reference and model evaluation.
 
