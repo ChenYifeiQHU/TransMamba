@@ -30,7 +30,12 @@ TransMamba/
 │
 ├── public_code/
 │   ├── README.md
-│   └── TransMamba_Public_Code.zip
+│   ├── evaluation_metrics.py
+│   ├── lsst_preprocessing.py
+│   ├── model_inference.py
+│   ├── train_transmamba.py
+│   ├── ztf_preprocessing.py
+│   └── requirements.txt
 │
 ├── .gitignore
 │
