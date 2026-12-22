@@ -145,4 +145,7 @@ The full bibliographic information and publication details will be added upon pu
 
 ## 11. Contact
 
-For inquiries regarding the complete LSST dataset or this research, please contact the first author.
+For inquiries regarding the datasets, model implementation, or this research, please contact:
+
+- **First Author:** chen_qhu@qq.com
+- **Corresponding Author:** yutingwu@qhu.edu.cn
