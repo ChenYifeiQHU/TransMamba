@@ -1,21 +1,26 @@
 # Public Code
 
-This directory provides the selected public code components
-of the TransMamba framework for astronomical transient
-classification.
+This directory contains the public code components of the TransMamba framework for astronomical transient classification.
 
-## Code Package
+## Contents
 
-- `TransMamba_Public_Code.zip`: Contains the selected Python
-  modules, preprocessing utilities, inference functions,
-  evaluation metrics, and installation instructions.
+| File | Description |
+|---|---|
+| `ztf_preprocessing.py` | ZTF data preprocessing and dataset splitting |
+| `lsst_preprocessing.py` | LSST data preprocessing and dataset splitting |
+| `train_transmamba.py` | TransMamba model architecture, ZTF training, and best model selection |
+| `model_inference.py` | Model inference and binary classification |
+| `evaluation_metrics.py` | Classification performance evaluation |
+| `requirements.txt` | Required Python dependencies |
 
-## Scope
+## Installation
 
-The public release provides selected research code for
-reference. The complete model architecture, core training
-implementation, and detailed training configurations
-are not included.
+Install the required dependencies using:
 
-For methodological details and experimental results,
-please refer to the associated research paper.
+    pip install -r requirements.txt
+
+## Notes
+
+Experiment-specific hyperparameter configurations are not included in this public release.
+
+For experimental details, datasets, and environmental configurations, please refer to the [main README](../README.md) and the associated research paper.
