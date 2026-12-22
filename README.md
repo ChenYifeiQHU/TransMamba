@@ -15,7 +15,7 @@ TransMamba/
 │
 ├── model/
 │   ├── README.md
-│   ├── ZTF-pretain-model.pth
+│   ├── ZTF-pretrain-model.pth
 │   └── LSST-fine-tune-model.pth
 │
 ├── preprocessing/
