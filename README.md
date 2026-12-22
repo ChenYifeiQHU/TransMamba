@@ -132,15 +132,13 @@ The experimental results and statistical summaries are provided in the [results]
 
 ## 9. Code Availability
 
-Selected Python modules and utilities are provided in the [public_code](public_code/) directory.
+The source code is provided in the [public_code](public_code/) directory, including data preprocessing, TransMamba model implementation, model training, inference, and performance evaluation.
 
-The [public code package](public_code/TransMamba_Public_Code.zip) includes selected data preprocessing, model inference, and evaluation utilities.
+The ZTF pre-trained and LSST fine-tuned model checkpoints are provided in the [model](model/) directory for research reference and model evaluation.
 
-Selected pre-trained model checkpoints are provided in the [model](model/) directory for research reference and model evaluation.
+The training implementation supports configurable hyperparameters for different experimental settings.
 
-The complete TransMamba model implementation, internal training procedures, and detailed training configurations are not included in this public release.
-
-This repository is intended to document the research methodology and provide selected materials for research reference.
+This repository is intended to facilitate research reproducibility and support further investigations into astronomical transient classification.
 
 ## 10. Citation
 
