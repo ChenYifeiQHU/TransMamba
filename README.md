@@ -1,6 +1,6 @@
-# TransMamba: Astronomical Transient Classification
+# TransMamba: Accurate and Scalable Real-Bogus Classification for Transient Detection
 
-This repository contains selected materials associated with our study on astronomical transient classification using a Mamba-based model.
+This repository contains the implementation and experimental materials of TransMamba, a Mamba-based framework for astronomical transient classification.
 
 ## 1. Overview
 
@@ -13,29 +13,23 @@ The proposed framework integrates convolutional feature extraction with bidirect
 ```text
 TransMamba/
 │
-├── model/
+├── Data Preprocessing/
 │   ├── README.md
-│   ├── ZTF-pretrain-model.pth
-│   └── LSST-fine-tune-model.pth
+│   ├── download_dataset.py
+│   ├── lsst_preprocessing.py
+│   └── ztf_preprocessing.py
 │
-├── preprocessing/
-│   ├── README.md
-│   └── Download_dataset.py
-│
-├── evaluation/
-│   └── README.md
-│
-├── results/
-│   └── README.md
-│
-├── public_code/
+├── Train-Inference/
 │   ├── README.md
 │   ├── evaluation_metrics.py
-│   ├── lsst_preprocessing.py
-│   ├── model_inference.py
-│   ├── train_transmamba.py
-│   ├── ztf_preprocessing.py
-│   └── requirements.txt
+│   ├── inference.py
+│   ├── requirements.txt
+│   └── train.py
+│
+├── model/
+│   ├── README.md
+│   ├── LSST-fine-tune-model.pth
+│   └── ZTF-pretrain-model.pth
 │
 ├── .gitignore
 │
@@ -96,7 +90,7 @@ The LSST dataset used in this study is publicly available in FITS format through
 
 The dataset can be downloaded from [Google Drive](https://drive.google.com/drive/folders/10qE5iCo-WireqJZDv26cAGkhKDhylrxa?usp=sharing).
 
-A Python script for downloading LSST data from the ALeRCE broker is provided in the [preprocessing](preprocessing/) directory (`Download_dataset.py`). The script supports downloading one selected passband at a time.
+A Python script for downloading LSST data from the ALeRCE broker is provided in the [Data Preprocessing](<Data Preprocessing/>) directory (`download_dataset.py`). The script supports downloading one selected passband at a time.
 
 ## 5. Model Architecture
 
@@ -108,9 +102,20 @@ Further information about the model architecture is provided in the [model](mode
 
 The preprocessing procedures include FITS image loading, image processing, normalization, and dataset preparation.
 
-Further information is provided in the [preprocessing](preprocessing/) directory.
+Separate preprocessing scripts are provided for the ZTF and LSST datasets.
 
-## 7. Evaluation
+Further information is provided in the [Data Preprocessing](<Data Preprocessing/>) directory.
+
+## 7. Training, Inference and Evaluation
+
+The `Train-Inference` directory contains the scripts for model training, inference, and performance evaluation.
+
+The main components include:
+
+- `train.py`: TransMamba model training.
+- `inference.py`: Model inference and prediction.
+- `evaluation_metrics.py`: Calculation of model performance metrics.
+- `requirements.txt`: Python dependencies required for the training and inference scripts.
 
 Model performance is assessed using the following seven metrics:
 
@@ -124,17 +129,32 @@ Model performance is assessed using the following seven metrics:
 
 The experimental evaluation is conducted over three independent runs. The mean and standard deviation are used to summarize the results.
 
-Details are provided in the [evaluation](evaluation/) directory.
+Further information is provided in the [Train-Inference](Train-Inference/) directory.
 
 ## 8. Experimental Results
 
-The experimental results and statistical summaries are provided in the [results](results/) directory.
+### 8.1 Main Results
+
+The following table summarizes the classification performance on the ZTF and LSST datasets. All values are reported as mean ± standard deviation over three independent runs.
+
+| Domain | Band | Accuracy (%) | Precision (%) | Recall (%) | F1-score (%) | MCC (%) | AP (%) |
+|---|---|---|---|---|---|---|---|
+| ZTF | g | 98.76 ± 0.22 | 97.49 ± 0.68 | 98.53 ± 0.69 | 98.01 ± 0.37 | 97.11 ± 0.53 | 99.74 ± 0.14 |
+| ZTF | r | 98.64 ± 0.49 | 98.25 ± 0.65 | 97.36 ± 1.14 | 97.80 ± 0.79 | 96.82 ± 1.14 | 99.57 ± 0.16 |
+| LSST | g | 95.53 ± 0.32 | 95.17 ± 0.80 | 95.93 ± 0.23 | 95.55 ± 0.30 | 91.06 ± 0.64 | 99.01 ± 0.14 |
+| LSST | r | 94.34 ± 0.53 | 94.98 ± 1.10 | 93.63 ± 0.41 | 94.30 ± 0.49 | 88.69 ± 0.10 | 98.76 ± 0.15 |
+| LSST | i | 98.95 ± 0.36 | 99.36 ± 0.51 | 98.55 ± 0.36 | 98.95 ± 0.39 | 97.90 ± 0.71 | 99.89 ± 0.02 |
+| LSST | u | 95.58 ± 2.39 | 93.48 ± 3.40 | 97.03 ± 2.12 | 95.21 ± 2.58 | 91.08 ± 4.73 | 98.95 ± 0.65 |
+| LSST | y | 93.25 ± 1.20 | 92.20 ± 3.92 | 94.68 ± 6.06 | 93.25 ± 1.28 | 86.81 ± 2.28 | 98.59 ± 1.05 |
+| LSST | z | 98.96 ± 0.44 | 99.11 ± 0.75 | 98.74 ± 0.82 | 98.93 ± 0.44 | 97.93 ± 0.87 | 99.84 ± 0.22 |
 
 ## 9. Code Availability
 
-The source code is provided in the [public_code](public_code/) directory, including data preprocessing, TransMamba model implementation, model training, inference, and performance evaluation.
+The source code is organized into the following directories:
 
-The ZTF pre-trained and LSST fine-tuned model checkpoints are provided in the [model](model/) directory for research reference and model evaluation.
+- [Data Preprocessing](<Data Preprocessing/>): Contains scripts for LSST data downloading and ZTF and LSST data preprocessing.
+- [Train-Inference](Train-Inference/): Contains the implementation of TransMamba model training, inference, and performance evaluation.
+- [model](model/): Contains the ZTF pre-trained and LSST fine-tuned model checkpoints, together with documentation.
 
 The training implementation supports configurable hyperparameters for different experimental settings.
 
